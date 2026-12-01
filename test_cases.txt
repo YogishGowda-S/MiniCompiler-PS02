@@ -1,0 +1,32 @@
+MINI COMPILER TEST CASES
+========================
+
+1. Valid declaration:
+int age = 20;
+
+2. Valid arithmetic:
+int result = (5 + 3) * 2;
+
+3. Valid conditional:
+if (x > 10) { print(x); }
+
+4. Valid while loop:
+while (x < 5) { x = x + 1; }
+
+5. Valid nested loops:
+while (x < 5) { while (y < 3) { y = y + 1; } x = x + 1; }
+
+6. Valid function:
+function add(int a, int b) { return a + b; }
+
+7. Lexical error (invalid @ character):
+int value = 10 @ 2;
+
+8. Syntax error (missing semicolon):
+int value = 10
+
+9. Syntax error (missing closing brace):
+if (x > 2) { print(x);
+
+10. Valid for loop:
+for (int i = 0; i < 5; i = i + 1) { print(i); }
